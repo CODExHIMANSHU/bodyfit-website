@@ -1,0 +1,200 @@
+/* ---- Font import ---- */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
+
+/* ---- Reset & base ---- */
+body {
+  margin: 0;
+  font-family: 'Fredoka', sans-serif;
+  background-color: #FFF8F0;
+  color: #2A1B2E;
+}
+
+/* ---- Navigation bar ---- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2A1B2E;
+  padding: 16px 40px;
+}
+
+nav p {
+  color: #FFF8F0;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #FFF8F0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ---- Hero section ---- */
+.hero {
+  background-color: #2A1B2E;
+  color: #FFF8F0;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #FF6B5B;
+  color: #FFF8F0;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* ---- Programs section ---- */
+.programs {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.programs h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.card {
+  display: inline-block;
+  width: 260px;
+  vertical-align: top;
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  color: #FF6B5B;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #555;
+}
+/* ---- Pricing section ---- */
+.pricing {
+  padding: 60px 40px;
+  text-align: center;
+  background-color: #FFF0E5;
+}
+
+.pricing h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.price-card {
+  display: inline-block;
+  width: 240px;
+  vertical-align: top;
+  background-color: white;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 28px 20px;
+  margin: 10px;
+}
+
+.price-card h3 {
+  color: #2A1B2E;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #FF6B5B;
+  margin: 8px 0;
+}
+
+.featured {
+  border: 2px solid #FF6B5B;
+  background-color: #FFF8F0;
+  transform: scale(1.05);
+}
+
+/* ---- Footer ---- */
+footer {
+  background-color: #2A1B2E;
+  color: #FFF8F0;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+footer p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* ---- Responsive: small screens ---- */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .card,
+  .price-card {
+    display: block;
+    width: auto;
+    margin: 10px auto;
+  }
+
+  .featured {
+    transform: scale(1);
+  }
+}
+/* ---- WhatsApp floating button ---- */
+.wa-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #25D366;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  z-index: 100;
+}

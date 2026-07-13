@@ -198,3 +198,54 @@ footer p {
   box-shadow: 0 4px 12px rgba(0,0,0,0.25);
   z-index: 100;
 }
+/* ---- Activities section ---- */
+.activities {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.activities h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.activity-card {
+  border-radius: 16px;
+  padding: 40px 20px;
+  color: white;
+}
+
+.activity-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.activity-card {
+  border-radius: 16px;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.activity-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  padding: 16px;
+}
+
+.activity-overlay h3 {
+  color: white;
+  font-size: 18px;
+}

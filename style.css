@@ -259,3 +259,28 @@ footer p {
   color: white;
   font-size: 18px;
 }
+/* ---- Page load animation ---- */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  animation: fadeSlideUp 0.8s ease-out;
+}
+
+.hero p {
+  animation: fadeSlideUp 0.8s ease-out 0.2s;
+  animation-fill-mode: backwards;
+}
+
+.hero .btn {
+  animation: fadeSlideUp 0.8s ease-out 0.4s;
+  animation-fill-mode: backwards;
+}
